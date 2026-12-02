@@ -60,4 +60,4 @@ jobs:
         with:
           node-version: 26
       - name: Run formatter in check mode
-        run: npx prettier -c "**.{yaml,yml}"
+        run: npx prettier -c "**.{json5,yaml,yml}"
