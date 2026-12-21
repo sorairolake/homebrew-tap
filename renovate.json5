@@ -16,7 +16,7 @@
     packageRules: [
       {
         matchPackageNames: ["Homebrew/actions/**"],
-        versioning: "regex:^(?<compatibility>.*)-v?(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)?$",
+        versioning: "regex:^(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)\\.(?<build>\\d+)?$",
       },
     ],
   },
