@@ -12,7 +12,7 @@
     ":configMigration",
   ],
   minimumReleaseAge: "7 days",
-  github-actions: {
+  "github-actions": {
     packageRules: [
       {
         matchPackageNames: ["Homebrew/actions/**"],
