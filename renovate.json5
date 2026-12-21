@@ -12,6 +12,16 @@
     ":configMigration",
   ],
   minimumReleaseAge: "7 days",
+  github-actions: {
+    extends: [":maintainLockFilesWeekly"],
+    packageRules: [
+      {
+        matchPackageNames: ["Homebrew/actions/**"],
+        versioning: "bump",
+      },
+    ],
+    rangeStrategy: "bump",
+  },
   homebrew: {
     enabled: false,
   },
