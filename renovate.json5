@@ -13,14 +13,12 @@
   ],
   minimumReleaseAge: "7 days",
   github-actions: {
-    extends: [":maintainLockFilesWeekly"],
     packageRules: [
       {
         matchPackageNames: ["Homebrew/actions/**"],
         versioning: "regex:^(?<compatibility>.*)-v?(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)?$",
       },
     ],
-    rangeStrategy: "bump",
   },
   homebrew: {
     enabled: false,
